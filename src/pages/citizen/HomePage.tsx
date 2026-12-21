@@ -83,7 +83,7 @@ const JOURNEY_STAGES = [
     description: '투명한 단계별 평가와 선발위원회 심의(시연)를 거쳐 연 5명(예시)을 선발하고 기초과학·언어 예비교육을 지원합니다.',
     icon: Users,
     badge: '제안서상 목표' as const,
-    image: '/images/journey-medical-campus.jpg?v=2',
+    image: '/images/step-02-selection.jpg?v=1',
     imageCaption: '수학·생명과학·화학·영어 집중 예비교육(예시)',
   },
   {
@@ -103,7 +103,7 @@ const JOURNEY_STAGES = [
     description: '해외 의대 국내 인정 여부 확인, 예비시험, 국가시험을 엄격히 분리 관리하며 공식 확인 전에는 완료로 표시하지 않습니다.',
     icon: FileCheck2,
     badge: '공식 검증 필요' as const,
-    image: '/images/journey-medical-campus.jpg?v=2',
+    image: '/images/step-04-license.jpg?v=1',
     imageCaption: '3단계 공식 자격 검증 가드레일 적용',
   },
   {
@@ -113,7 +113,7 @@ const JOURNEY_STAGES = [
     description: '광석·부적·가야곡·은진·채운면 등 의료접근성 취약 권역을 중심으로 정착지원과 배치 계획을 사전 설계합니다.',
     icon: MapPin,
     badge: '제안서상 목표' as const,
-    image: '/images/journey-hometown-care.jpg?v=2',
+    image: '/images/step-05-placement.jpg?v=1',
     imageCaption: '고향으로 돌아오는 맞춤형 복무 배치 시나리오',
   },
   {

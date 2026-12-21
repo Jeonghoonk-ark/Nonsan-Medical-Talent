@@ -11,11 +11,13 @@ import {
   MapPin,
   BookOpen,
   LayoutDashboard,
+  Share2,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { PocBanner } from '@/components/ui/PocBanner';
 import { OfflineBanner } from '@/components/ui/OfflineBanner';
 import { DemoGuideDrawer } from '@/components/ui/DemoGuideDrawer';
+import { ShareModal } from '@/components/ui/ShareModal';
 import { useNmtStore } from '@/repositories/useNmtStore';
 import { ROLE_META } from '@/domain/transitions';
 
@@ -40,6 +42,7 @@ const MOBILE_BOTTOM_NAV = [
 
 export function CitizenLayout() {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
   const { currentRole, setRole } = useNmtStore();
   const location = useLocation();
   const isHome = location.pathname === '/';
@@ -97,6 +100,16 @@ export function CitizenLayout() {
             </nav>
 
             <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setShareOpen(true)}
+                aria-label="카카오톡 및 링크 공유하기"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#FEE500]/90 hover:bg-[#FEE500] text-[#191919] px-3 py-2 text-xs font-bold transition shadow-sm cursor-pointer whitespace-nowrap"
+              >
+                <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="hidden sm:inline">공유</span>
+              </button>
+
               <Link
                 to="/admin"
                 onClick={() => {
@@ -252,6 +265,7 @@ export function CitizenLayout() {
         })}
       </nav>
       <DemoGuideDrawer />
+      <ShareModal open={shareOpen} onClose={() => setShareOpen(false)} />
     </div>
   );
 }
