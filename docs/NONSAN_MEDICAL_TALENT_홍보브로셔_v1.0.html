@@ -1,0 +1,1209 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>논산시 「지역 사랑 의사」 인재 양성 통합 포털 PWA 홍보 브로셔 v1.0</title>
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <style>
+    :root {
+      --navy-950: #081A25;
+      --navy-900: #0C2535;
+      --navy-800: #143B52;
+      --navy-700: #1D4E6B;
+      --teal-700: #0A635C;
+      --teal-600: #0E8279;
+      --teal-100: #D5F4F0;
+      --teal-50: #ECFDF9;
+      --cream-50: #F7F5EF;
+      --cream-100: #EFECE2;
+      --gold-600: #9E6E24;
+      --gold-500: #D9A75C;
+      --gold-400: #E8C487;
+      --gold-100: #FBF4E7;
+      --slate-600: #3D5A6B;
+      --slate-500: #5A7383;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      background: #E4E7EA;
+      color: var(--navy-800);
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      line-height: 1.45;
+      font-size: 11px;
+    }
+
+    .toolbar {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 50;
+      display: flex;
+      gap: 8px;
+    }
+
+    .toolbar button {
+      background: var(--navy-900);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(12, 37, 53, 0.25);
+    }
+
+    .toolbar button:hover {
+      background: var(--teal-600);
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 18px auto;
+      background: var(--cream-50);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 18px 48px rgba(12, 37, 53, 0.16);
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* ================= PAGE 1 ================= */
+    .hero {
+      position: relative;
+      height: 86mm;
+      background: var(--navy-900);
+      color: #fff;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .hero img.hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 26, 37, 0.94) 0%, rgba(12, 37, 53, 0.80) 52%, rgba(14, 130, 121, 0.18) 100%),
+        linear-gradient(180deg, rgba(8, 26, 37, 0.45) 0%, transparent 45%, rgba(8, 26, 37, 0.86) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 9mm 14mm 8mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--gold-400);
+      letter-spacing: 0.2px;
+    }
+
+    .poc-pill {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(14, 130, 121, 0.85);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-title-block {
+      max-width: 118mm;
+    }
+
+    .hero-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #8FE9DF;
+      margin-bottom: 5px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-400);
+    }
+
+    .hero-sub {
+      font-size: 10.5px;
+      line-height: 1.6;
+      color: rgba(247, 245, 239, 0.9);
+    }
+
+    .hero-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .url-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(232, 196, 135, 0.45);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 10px;
+      color: #fff;
+    }
+
+    .url-box strong {
+      color: var(--gold-400);
+      font-weight: 800;
+    }
+
+    .hero-flow {
+      font-size: 8.8px;
+      font-weight: 600;
+      color: #D5F4F0;
+    }
+
+    .content-p1 {
+      padding: 5.5mm 13mm 4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 4.2mm;
+      flex: 1;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .kpi-card {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.1);
+      border-top: 3px solid var(--teal-600);
+      border-radius: 10px;
+      padding: 9px 10px;
+    }
+
+    .kpi-card:nth-child(2) { border-top-color: var(--navy-800); }
+    .kpi-card:nth-child(3) { border-top-color: var(--gold-500); }
+    .kpi-card:nth-child(4) { border-top-color: var(--teal-700); }
+
+    .kpi-tag {
+      display: inline-block;
+      font-size: 7.2px;
+      font-weight: 700;
+      color: var(--gold-600);
+      background: var(--gold-100);
+      padding: 1.5px 5.5px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .kpi-label {
+      font-size: 8.3px;
+      font-weight: 600;
+      color: var(--slate-500);
+    }
+
+    .kpi-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.3px;
+      margin: 1px 0;
+    }
+
+    .kpi-sub {
+      font-size: 7.6px;
+      color: var(--teal-600);
+      font-weight: 600;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 6px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      font-size: 9px;
+      font-weight: 800;
+    }
+
+    .section-note {
+      font-size: 8px;
+      font-weight: 600;
+      color: var(--teal-600);
+    }
+
+    .why-box {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.1);
+      border-left: 4px solid var(--navy-800);
+      border-radius: 10px;
+      padding: 10px 13px;
+      font-size: 9.5px;
+      line-height: 1.62;
+      color: var(--slate-600);
+    }
+
+    .why-box strong {
+      color: var(--navy-900);
+    }
+
+    .diff-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+
+    .diff-card {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.1);
+      border-radius: 11px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .diff-badge {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      font-size: 7.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--teal-50);
+      color: var(--teal-700);
+      border: 1px solid rgba(14, 130, 121, 0.25);
+    }
+
+    .diff-card:nth-child(2) .diff-badge {
+      background: #E8F0F5;
+      color: var(--navy-800);
+      border-color: rgba(20, 59, 82, 0.2);
+    }
+
+    .diff-card:nth-child(3) .diff-badge {
+      background: var(--gold-100);
+      color: var(--gold-600);
+      border-color: rgba(217, 167, 92, 0.4);
+    }
+
+    .diff-card:nth-child(4) .diff-badge {
+      background: #FEF3C7;
+      color: #854D0E;
+      border-color: rgba(217, 119, 6, 0.3);
+    }
+
+    .diff-card h3 {
+      font-size: 10.8px;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-top: 2px;
+    }
+
+    .diff-card p {
+      font-size: 8.7px;
+      line-height: 1.54;
+      color: var(--slate-600);
+    }
+
+    .stages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+
+    .stage-card {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.1);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .stage-img-wrap {
+      position: relative;
+      height: 20.5mm;
+      background: var(--navy-900);
+      overflow: hidden;
+    }
+
+    .stage-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+    }
+
+    .stage-step-pill {
+      position: absolute;
+      top: 4px;
+      left: 5px;
+      background: rgba(12, 37, 53, 0.85);
+      color: var(--gold-400);
+      font-size: 7px;
+      font-weight: 800;
+      padding: 1.5px 6px;
+      border-radius: 999px;
+    }
+
+    .stage-meta {
+      padding: 5px 7px 6px;
+    }
+
+    .stage-meta strong {
+      display: block;
+      font-size: 8.8px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .stage-meta span {
+      display: block;
+      font-size: 7.4px;
+      color: var(--slate-500);
+      margin-top: 1px;
+    }
+
+    .page-foot {
+      margin-top: auto;
+      padding: 5mm 13mm;
+      background: #fff;
+      border-top: 1px solid rgba(20, 59, 82, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 7.8px;
+      color: var(--slate-500);
+      flex-shrink: 0;
+    }
+
+    .page-foot strong {
+      color: var(--navy-800);
+    }
+
+    /* ================= PAGE 2 ================= */
+    .p2-header {
+      background: linear-gradient(120deg, var(--navy-900) 0%, var(--navy-800) 60%, var(--teal-700) 100%);
+      color: #fff;
+      padding: 9mm 13mm 7.5mm;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .p2-header h1 {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin-top: 3px;
+    }
+
+    .p2-header .sub {
+      font-size: 8.8px;
+      color: var(--teal-100);
+      font-weight: 600;
+    }
+
+    .p2-tag {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(232, 196, 135, 0.45);
+      color: var(--gold-400);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 8px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .content-p2 {
+      padding: 7.5mm 13mm 7mm;
+      display: flex;
+      flex-direction: column;
+      gap: 6mm;
+      flex: 1;
+    }
+
+    table.feature-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(20, 59, 82, 0.12);
+      font-size: 8.5px;
+    }
+
+    table.feature-table thead th {
+      background: var(--navy-800);
+      color: #fff;
+      padding: 7px 9px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 8.5px;
+    }
+
+    table.feature-table thead th:nth-child(3) {
+      background: var(--teal-700);
+    }
+
+    table.feature-table tbody td {
+      padding: 7px 9px;
+      border-bottom: 1px solid rgba(20, 59, 82, 0.08);
+      vertical-align: top;
+      color: var(--slate-600);
+      line-height: 1.48;
+    }
+
+    table.feature-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.feature-table tbody td:first-child {
+      font-weight: 800;
+      color: var(--navy-900);
+      background: #F4F7F9;
+      width: 17%;
+      white-space: nowrap;
+    }
+
+    table.feature-table tbody td strong {
+      color: var(--navy-900);
+    }
+
+    /* Budget Highlight */
+    .budget-panel {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.12);
+      border-radius: 12px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .budget-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.2fr;
+      gap: 8px;
+    }
+
+    .b-box {
+      border-radius: 9px;
+      padding: 9px 11px;
+    }
+
+    .b-box.teal {
+      background: linear-gradient(135deg, var(--teal-600), var(--teal-700));
+      color: #fff;
+    }
+
+    .b-box.navy {
+      background: linear-gradient(135deg, var(--navy-800), var(--navy-900));
+      color: #fff;
+    }
+
+    .b-box.cream {
+      background: var(--cream-50);
+      border: 1px solid rgba(20, 59, 82, 0.12);
+      color: var(--navy-900);
+    }
+
+    .b-box .b-label {
+      font-size: 7.7px;
+      opacity: 0.88;
+      font-weight: 600;
+    }
+
+    .b-box .b-val {
+      font-size: 18px;
+      font-weight: 800;
+      margin: 1px 0;
+      letter-spacing: -0.3px;
+    }
+
+    .b-box.navy .b-val {
+      color: var(--gold-400);
+    }
+
+    .b-box .b-sub {
+      font-size: 7.3px;
+      opacity: 0.85;
+    }
+
+    .mini-comp {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.8px;
+    }
+
+    .mini-comp th, .mini-comp td {
+      padding: 3px 5px;
+      border-bottom: 1px solid rgba(20, 59, 82, 0.08);
+      text-align: right;
+    }
+
+    .mini-comp th:first-child, .mini-comp td:first-child {
+      text-align: left;
+      font-weight: 700;
+    }
+
+    .mini-comp tr.hl td {
+      background: var(--teal-50);
+      font-weight: 800;
+      color: var(--teal-700);
+    }
+
+    .budget-note {
+      font-size: 7.9px;
+      color: var(--gold-600);
+      background: var(--gold-100);
+      border: 1px solid rgba(217, 167, 92, 0.38);
+      border-radius: 7px;
+      padding: 5.5px 9px;
+      line-height: 1.48;
+    }
+
+    /* Demo Steps */
+    .demo-list {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .demo-step {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.12);
+      border-radius: 10px;
+      padding: 9px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .demo-step .d-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 800;
+      color: var(--teal-700);
+    }
+
+    .demo-step .d-time {
+      font-size: 7px;
+      font-weight: 700;
+      color: var(--gold-600);
+      background: var(--gold-100);
+      padding: 1px 5px;
+      border-radius: 999px;
+    }
+
+    .demo-step h4 {
+      font-size: 9px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .demo-step p {
+      font-size: 7.5px;
+      line-height: 1.45;
+      color: var(--slate-600);
+    }
+
+    /* Roadmap + Access */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 9px;
+    }
+
+    .info-card {
+      background: #fff;
+      border: 1px solid rgba(20, 59, 82, 0.12);
+      border-radius: 11px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .info-card h3 {
+      font-size: 10.2px;
+      font-weight: 800;
+      color: var(--navy-900);
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(20, 59, 82, 0.1);
+    }
+
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 8.2px;
+      color: var(--slate-600);
+      line-height: 1.45;
+    }
+
+    .info-list li strong {
+      color: var(--navy-900);
+    }
+
+    .access-card {
+      background: var(--navy-900);
+      color: #fff;
+      border-radius: 11px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .access-card h3 {
+      font-size: 10.2px;
+      font-weight: 800;
+      color: var(--gold-400);
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .access-row {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      font-size: 8px;
+    }
+
+    .access-row span {
+      color: #8FE9DF;
+      font-weight: 700;
+      font-size: 7.2px;
+    }
+
+    .access-row strong {
+      color: #fff;
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+
+    .src-badge {
+      font-size: 7px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid;
+    }
+    .src-badge.proposal { background: #FBF4E7; color: #8F6320; border-color: rgba(217, 167, 92, 0.5); }
+    .src-badge.demo { background: #E6EEF3; color: #143B52; border-color: rgba(20, 59, 82, 0.25); }
+    .src-badge.verify { background: #FFF1F2; color: #BE123C; border-color: #FECDD3; }
+    .src-badge.verified { background: #ECFDF9; color: #0E8279; border-color: rgba(14, 130, 121, 0.35); }
+
+    .disclaimer-box {
+      background: #FFF1F2;
+      border: 1px solid #FECDD3;
+      border-left: 4px solid #E11D48;
+      border-radius: 9px;
+      padding: 8px 11px;
+      font-size: 7.8px;
+      color: #881337;
+      line-height: 1.5;
+    }
+
+    .disclaimer-box strong {
+      font-weight: 800;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button onclick="window.print()">인쇄 / PDF 저장</button>
+  </div>
+
+  <!-- ================= PAGE 1 ================= -->
+  <section class="page">
+    <header class="hero">
+      <img class="hero-bg" src="../public/images/og-share-card.jpg" alt="논산시 지역 사랑 의사 인재 양성 포털 비주얼" />
+      <div class="hero-scrim"></div>
+      <div class="hero-inner">
+        <div class="hero-top">
+          <span class="brand-pill">NONSAN MEDICAL TALENT (NMT) · 통합 포털 PWA</span>
+          <span class="poc-pill">정책제안 기반 POC · 가상 시연</span>
+        </div>
+
+        <div class="hero-title-block">
+          <p class="hero-kicker">논산시 「지역 사랑 의사」 인재 양성 프로젝트</p>
+          <h1>논산에서 시작된 꿈,<br /><span>다시 논산의 건강한 미래로.</span></h1>
+          <p class="hero-sub">
+            지역인재 발굴부터 공정 선발·예비교육·해외 의대 6년 교육·국내 의사면허 검증·지정 면 6년 지역복무까지
+            전주기를 하나의 투명한 디지털 플랫폼으로 잇는 차세대 공공의료·에듀테크 POC입니다.
+          </p>
+        </div>
+
+        <div class="hero-footer">
+          <div class="url-box">
+            <span>라이브 시연</span>
+            <strong>https://nonsan-med.nexis.it.kr</strong>
+          </div>
+          <div class="hero-flow">지역 성장 → 인재 선발 → 해외 의학교육 → 국내 면허 검증 → 고향 지역복무</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content-p1">
+      <!-- Proposal Key Figures -->
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <span class="kpi-tag">제안서상 목표</span>
+          <div class="kpi-label">연간 시범 선발</div>
+          <div class="kpi-val">연 5명</div>
+          <div class="kpi-sub">우선 배정 5개 면 중심</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-tag">제안서상 목표</span>
+          <div class="kpi-label">1인 지원 상한(6년)</div>
+          <div class="kpi-val">최대 2.4억</div>
+          <div class="kpi-sub">연 4,000만 원 상한(안)</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-tag">제안서상 목표</span>
+          <div class="kpi-label">목표 지역복무</div>
+          <div class="kpi-val">6년 복무</div>
+          <div class="kpi-sub">국내 의사면허 취득 후</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-tag">보편 교육복지</span>
+          <div class="kpi-label">진로·진학 배움터</div>
+          <div class="kpi-val">전 학생</div>
+          <div class="kpi-sub">초·중·고·학부모 전면 개방</div>
+        </div>
+      </div>
+
+      <!-- 01 Why -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">01</span> 왜 통합 디지털 플랫폼이 필요한가요?</h2>
+          <span class="section-note">12년+ 초장기 인재양성 사업의 연속성 확보</span>
+        </div>
+        <div class="why-box">
+          「지역 사랑 의사」 프로젝트는 <strong>중학교 3학년 선발부터 6년 의학교육, 국내 면허 검증, 6년 지역복무</strong>까지
+          12년 이상 이어지는 장기 사업입니다. 홍보·모집·선발·학업관리·예산집행·복무배치가 분절되면 행정 담당자는 일관된
+          관리가 어렵고, 시민·학부모도 사업의 진행을 신뢰하기 어렵습니다. 본 포털은 단순 홍보 홈페이지를 넘어
+          <strong>시민의 직관적 체험과 지자체의 전주기 통합 행정</strong>을 동시에 시연하는 실행형 PWA입니다.
+        </div>
+      </div>
+
+      <!-- 02 4 Key Differentiators -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">02</span> 4대 핵심 차별화 포인트</h2>
+          <span class="section-note">최신 에듀테크 UX × 공공의료 신뢰성</span>
+        </div>
+        <div class="diff-grid">
+          <div class="diff-card">
+            <span class="diff-badge">STORYTELLING & UX</span>
+            <h3>4장 시네마틱 인트로 & 6단계 고유 비주얼</h3>
+            <p>
+              <strong>비전 → 인재발굴 → 의학교육 → 지역복무</strong> 4장 로테이션 히어로와 6단계별 고유
+              이미지로 지역 인재가 고향의 의사로 돌아오는 여정을 감성적이고 직관적으로 전달합니다.
+            </p>
+          </div>
+          <div class="diff-card">
+            <span class="diff-badge">REAL-TIME WORKFLOW</span>
+            <h3>시민 신청 ↔ 관리자 선발 양방향 실시간 연동</h3>
+            <p>
+              시민이 모의 지원서를 제출하면 접수번호(<code>NMT-2026-XXXX</code>)가 발급되어 관리자 대시보드에
+              즉시 반영되며, <strong>최종 선정 시 장학생 성장 타임라인이 자동 생성</strong>됩니다.
+            </p>
+          </div>
+          <div class="diff-card">
+            <span class="diff-badge">GOVERNANCE & TRUST</span>
+            <h3>출처 배지 · 3단계 면허 가드레일 · 재정 분리</h3>
+            <p>
+              미확정 정책을 기정사실화하지 않도록 모든 수치에 상태 배지를 표기하고, 외국학교 인정·예비시험·국시
+              <strong>3단계 검증 완료 전에는 면허·복무 단계 전환을 차단</strong>합니다.
+            </p>
+          </div>
+          <div class="diff-card">
+            <span class="diff-badge">MOBILE PWA & BRIEFING</span>
+            <h3>설치형 PWA · 카카오톡 공유 카드 · 인쇄 최적화</h3>
+            <p>
+              별도 앱 설치 없이 스마트폰·태블릿에서 실행되는 PWA로, <strong>카카오톡 미리보기 공유 카드(OG)</strong>,
+              브리핑 요약 복사, PDF 인쇄, 전 화면 연동 9단계 시연 가이드를 기본 제공합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 6-Stage Visual Journey -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">03</span> 논산에서 시작해 다시 고향으로 돌아오는 6단계 여정</h2>
+          <span class="section-note">전 단계 고유 에디토리얼 비주얼 적용</span>
+        </div>
+        <div class="stages-grid">
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/hero-student-dream.jpg" alt="지역인재 발굴" />
+              <span class="stage-step-pill">STEP 01</span>
+            </div>
+            <div class="stage-meta">
+              <strong>지역인재 발굴</strong>
+              <span>관내 중3 · 자격 사전체크 · 배움터</span>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/step-02-selection.jpg" alt="공정 선발 및 예비교육" />
+              <span class="stage-step-pill">STEP 02</span>
+            </div>
+            <div class="stage-meta">
+              <strong>공정 선발 · 예비교육</strong>
+              <span>서류·평가·면접 · 기초과학 예비 과정</span>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/journey-medical-campus.jpg" alt="해외 의과대학 6년" />
+              <span class="stage-step-pill">STEP 03</span>
+            </div>
+            <div class="stage-meta">
+              <strong>해외 의과대학 6년</strong>
+              <span>학기별 학업·출결 · 조기 위험 경보</span>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/step-04-license.jpg" alt="국내 면허 검증 및 취득" />
+              <span class="stage-step-pill">STEP 04</span>
+            </div>
+            <div class="stage-meta">
+              <strong>국내 면허 검증 · 취득</strong>
+              <span>인정 · 예비시험 · 국시 3단계 가드레일</span>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/step-05-placement.jpg" alt="지정 면 배치 계획" />
+              <span class="stage-step-pill">STEP 05</span>
+            </div>
+            <div class="stage-meta">
+              <strong>지정 면 배치 계획</strong>
+              <span>광석·부적·가야곡·은진·채운면(우선안)</span>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-img-wrap">
+              <img src="../public/images/journey-hometown-care.jpg" alt="6년 지역 의료복무" />
+              <span class="stage-step-pill">STEP 06</span>
+            </div>
+            <div class="stage-meta">
+              <strong>6년 지역 의료복무</strong>
+              <span>논산 이웃을 지키는 1차 의료 생태계</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span><strong>NONSAN MEDICAL TALENT (NMT)</strong> · 홍보 브로셔 v1.0</span>
+      <span>정책제안 기반 POC · 가상 시연 데이터 | <strong>1 / 2</strong></span>
+    </footer>
+  </section>
+
+  <!-- ================= PAGE 2 ================= -->
+  <section class="page">
+    <header class="p2-header">
+      <div>
+        <div class="sub">NONSAN MEDICAL TALENT (NMT) · FUNCTIONAL & DEMO BRIEF</div>
+        <h1>주요 기능 · 재정 투명성 · 3분 라이브 시연 안내</h1>
+      </div>
+      <span class="p2-tag">논산시 제안 · 설명회용</span>
+    </header>
+
+    <div class="content-p2">
+      <!-- 04 Feature Matrix -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">04</span> 시민 포털 vs 관리자 포털 핵심 기능</h2>
+          <span class="section-note">역할 분리(시민·학생·담당자·운영기관·심사위원)</span>
+        </div>
+        <table class="feature-table">
+          <thead>
+            <tr>
+              <th>영역</th>
+              <th>시민 · 학생 · 학부모 포털</th>
+              <th>논산시 · 운영기관 · 심사위원 관리자 포털</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>안내 · 현황</td>
+              <td>4장 로테이션 홈, 6단계 여정 쇼케이스, 사업소개 및 <strong>7대 정책 전제 검증 목록</strong>, 공지·FAQ</td>
+              <td><strong>운영 대시보드</strong> — KPI 4종, 지원자 심사 퍼널, 면별 분포, 예산 미리보기 차트, 경보 및 감사로그</td>
+            </tr>
+            <tr>
+              <td>모집 · 선발</td>
+              <td>문답형 <strong>자격 사전체크</strong>(법적 판정 아님), 4단계 <strong>모의 온라인 신청</strong>, 접수번호별 <strong>지원현황 조회</strong></td>
+              <td><strong>지원자·선발 심사</strong> 드로어(권한 제한, 평가 기록, 자동 장학생 생성) + <strong>모집·기수 관리</strong> 탭</td>
+            </tr>
+            <tr>
+              <td>양성 · 복무</td>
+              <td>시뮬레이션 <strong>장학생 성장여정 타임라인</strong>, 학기 요약 및 3단계 면허 검증 상태 분리 표시</td>
+              <td><strong>학업·출결 위험 경보 조치 기록</strong>, <strong>3단계 면허 검증 가드레일</strong>, 지역복무 배치 및 경과월수 관리</td>
+            </tr>
+            <tr>
+              <td>지역 · 재정</td>
+              <td>우선 배정 5개 면(광석·부적·가야곡·은진·채운) <strong>인터랙티브 지역 의료지도</strong> (미검증 기관수 제외)</td>
+              <td><strong>사업비 시뮬레이터</strong>(3/5/13명 비교, 42억 vs 72억 구분, 브리핑 요약 복사, PDF 인쇄), 지역 성과 분석</td>
+            </tr>
+            <tr>
+              <td>복지 · 거버넌스</td>
+              <td>전 학생 대상 <strong>진로·진학 배움터</strong>(보편 교육복지), <strong>카카오톡 공유 카드</strong> 미리보기·원클릭 공유</td>
+              <td>공지 게시/숨김 실시간 연동, <strong>역할별 접근 제어(RBAC)</strong> 매트릭스, 전체 행위 감사로그</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 05 Budget Clarity -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">05</span> 재정 시뮬레이터: 42억 원 vs 72억 원 명확한 구분</h2>
+          <span class="section-note">제안서 기준(연 4,000만 원 상한 · 6년 · 6개 기수)</span>
+        </div>
+        <div class="budget-panel">
+          <div class="budget-top">
+            <div class="b-box teal">
+              <div class="b-label">유학 첫 6개년 현금 집행 합계 (N=5)</div>
+              <div class="b-val">42억 원</div>
+              <div class="b-sub">1~6년차 실제 집행액 누적 (2+4+6+8+10+12억)</div>
+            </div>
+            <div class="b-box navy">
+              <div class="b-label">6개 기수 전체 30명 총 지원 약정액</div>
+              <div class="b-val">72억 원</div>
+              <div class="b-sub">30명 × 2.4억 원 (7년차 이후 후속 집행 포함)</div>
+            </div>
+            <div class="b-box cream">
+              <div class="b-label" style="color: var(--navy-800); margin-bottom: 3px;">선발 규모별 비교 (중도탈락·상승률 0%)</div>
+              <table class="mini-comp">
+                <thead>
+                  <tr><th>구분</th><th>총인원</th><th>6개년 현금</th><th>총 약정</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>연 3명</td><td>18명</td><td>25.2억</td><td>43.2억</td></tr>
+                  <tr class="hl"><td>연 5명(안)</td><td>30명</td><td>42억</td><td>72억</td></tr>
+                  <tr><td>연 13명</td><td>78명</td><td>109.2억</td><td>187.2억</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="budget-note">
+            <strong>투명한 재정 원칙:</strong> 첫 6개년 현금 유출(42억)과 6개 기수 전체 약정 규모(72억)를 혼동하지 않도록 분리 표기하며,
+            제안서의 공공 40% / 기업 30% / 기부 30% 분담 비율은 <strong>미확정 예시 가정</strong>으로 안내합니다. 중도탈락률·물가상승률 슬라이더 조정과 브리핑 요약 복사를 지원합니다.
+          </div>
+        </div>
+      </div>
+
+      <!-- 06 3-Min Live Demo Flow -->
+      <div>
+        <div class="section-head">
+          <h2><span class="section-num">06</span> 설명회 · 제안 발표 3분 라이브 시연 시나리오</h2>
+          <span class="section-note">상단 「시연 가이드 (9단계)」 및 「초기화」 버튼 상시 지원</span>
+        </div>
+        <div class="demo-list">
+          <div class="demo-step">
+            <div class="d-num"><span>STEP 1</span><span class="d-time">30초</span></div>
+            <h4>비전 제시</h4>
+            <p>홈(<code>/</code>) 4장 로테이션 히어로와 6단계 고유 이미지로 사업 가치를 전달합니다.</p>
+          </div>
+          <div class="demo-step">
+            <div class="d-num"><span>STEP 2</span><span class="d-time">30초</span></div>
+            <h4>지역성 확인</h4>
+            <p>지역 의료지도에서 <strong>광석면</strong> 등 우선 5개 면을 눌러 시뮬레이션 지표를 확인합니다.</p>
+          </div>
+          <div class="demo-step">
+            <div class="d-num"><span>STEP 3</span><span class="d-time">45초</span></div>
+            <h4>시민 모의신청</h4>
+            <p>자격 사전체크 후 가명 지원서를 제출해 접수번호를 발급받습니다.</p>
+          </div>
+          <div class="demo-step">
+            <div class="d-num"><span>STEP 4</span><span class="d-time">45초</span></div>
+            <h4>행정·선발 연동</h4>
+            <p>관리자 전환 → 대시보드 +1 확인 → 최종 선정으로 장학생 자동 생성 및 경보 조치 시연.</p>
+          </div>
+          <div class="demo-step">
+            <div class="d-num"><span>STEP 5</span><span class="d-time">30초</span></div>
+            <h4>재정·보고</h4>
+            <p>3/5/13명 비교표·42억/72억 차이를 제시하고 브리핑 요약 복사·PDF 출력으로 마무리.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 07 Roadmap + Access Info -->
+      <div class="two-col">
+        <div class="info-card">
+          <h3>07. 확장 아키텍처 & 데이터 신뢰성 원칙</h3>
+          <ul class="info-list">
+            <li><strong>정식 전환 구조:</strong> <code>Repository 인터페이스</code> 기반으로 설계되어 화면 변경을 최소화하며 <strong>FastAPI + PostgreSQL/PostGIS + 본인인증/RBAC</strong>로 전환 가능합니다.</li>
+            <li><strong>성능 · 보안:</strong> 라우트별 지연 로딩·벤더 청크 분리(초기 앱 JS 137 kB, gzip 40 kB) 및 민감정보·<code>/api/</code> 서비스워커 오프라인 캐시 제외 원칙을 적용했습니다.</li>
+            <li><strong>향후 공식 검증 과제:</strong> 보건복지부·국시원 외국학교 인정 확인, 미성년자 유학 안전 체계, 의무복무/환수 조례 검토, 공식 의료기관 현황 연계.</li>
+          </ul>
+          <div class="badge-row">
+            <span class="src-badge proposal">제안서상 목표</span>
+            <span class="src-badge demo">가상 시연 데이터</span>
+            <span class="src-badge verify">공식 검증 필요</span>
+            <span class="src-badge verified">공식 확인 완료</span>
+          </div>
+        </div>
+
+        <div class="access-card">
+          <h3>바로 체험하기 (LIVE POC)</h3>
+          <div class="access-row">
+            <span>대민 포털 (Cloudflare Workers)</span>
+            <strong>https://nonsan-med.nexis.it.kr</strong>
+          </div>
+          <div class="access-row">
+            <span>관리자 통합 포털 (시연 권한 전환)</span>
+            <strong>https://nonsan-med.nexis.it.kr/admin</strong>
+          </div>
+          <div class="access-row">
+            <span>GitHub 오픈 저장소</span>
+            <strong>github.com/Jeonghoonk-ark/Nonsan-Medical-Talent</strong>
+          </div>
+          <div class="access-row">
+            <span>기술 스택</span>
+            <strong>React 18 · TS · Vite 6 · Tailwind v4 · PWA · Recharts</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disclaimer-box">
+        <strong>※ 필수 고지사항:</strong> 본 브로셔와 라이브 포털은 「논산시 ‘지역 사랑 의사’ 인재 양성 프로젝트 정책제안서」의 디지털 구현 가능성을 시연하기 위한
+        <strong>POC(개념검증)</strong>입니다. 모든 신청·선발·학업·예산·면허·복무 데이터는 가상 시연용이며 실제 사업 승인, 의료인 자격 인정, 예산 확보, 법적 강제력을 보증하지 않습니다.
+        <strong>모의 신청 체험 시 실제 학생 개인정보(실명·주민번호·연락처·주소)를 절대 입력하지 마세요.</strong>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span><strong>NONSAN MEDICAL TALENT (NMT)</strong> · 문의/시연 자료: 2026.12</span>
+      <span>“논산에서 시작된 꿈, 다시 논산의 건강한 미래로.” | <strong>2 / 2</strong></span>
+    </footer>
+  </section>
+</body>
+</html>
