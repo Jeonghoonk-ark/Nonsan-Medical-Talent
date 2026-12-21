@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#143B52" />
+    <title>오프라인 안내 | 논산시 지역 사랑 의사 포털 (POC)</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+        background: #F7F5EF;
+        color: #143B52;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        max-width: 480px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid rgba(20, 59, 82, 0.12);
+        border-radius: 20px;
+        padding: 36px 28px;
+        box-shadow: 0 20px 50px rgba(12, 37, 53, 0.08);
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        background: #ECFDF9;
+        color: #0E8279;
+        font-weight: 700;
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        margin-bottom: 18px;
+      }
+      h1 { font-size: 22px; font-weight: 800; margin-bottom: 12px; color: #0C2535; }
+      p { font-size: 14px; line-height: 1.7; color: #3D5A6B; margin-bottom: 24px; }
+      button {
+        background: #143B52;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        padding: 12px 24px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      button:hover { background: #0E8279; }
+      .note { margin-top: 20px; font-size: 12px; color: #6B8292; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">오프라인 모드 안내</div>
+      <h1>인터넷 연결이 잠시 끊어졌습니다</h1>
+      <p>
+        현재 네트워크 연결을 확인할 수 없습니다. 이미 저장된 공개 안내 화면은
+        열람하실 수 있으며, 모의 신청 및 관리자 시연 변경 작업은 연결이 복구되면
+        정상적으로 이용할 수 있습니다.
+      </p>
+      <button onclick="window.location.reload()">다시 연결 시도</button>
+      <p class="note">보안 원칙상 민감 정보는 서비스워커 오프라인 캐시에 저장하지 않습니다.</p>
+    </main>
+  </body>
+</html>
